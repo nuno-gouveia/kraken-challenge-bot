@@ -5,7 +5,7 @@ Automation for Nuno's **Kraken Funded challenge**: $1,000 of Kraken's money, pas
 This repo replaces a setup where Claude wrote daily emails and Nuno typed price alerts into the Kraken app by hand. That was error prone. The new setup:
 
 1. **A heartbeat script** (GitHub Actions, every 5 minutes) reads the Kraken price, checks it against `state/alerts.json`, and messages Nuno on **Telegram** when he has to act.
-2. **Claude does the thinking once a day.** A scheduled Claude Code session writes the daily brief, sets that day's alerts by committing `state/alerts.json`, and emails the plan.
+2. **Claude does the thinking once a day.** A scheduled Claude Code session writes the daily brief, sets that day's alerts by committing `state/alerts.json`; the push sends Nuno the plan on Telegram. No email since 30 Nov 2026 (Nuno).
 3. **Nuno reports fills back on Telegram** (`/bought`, `/sold`), and the heartbeat writes them into `state/account.json`, so every later run knows the position.
 
 **Read `SPEC.md` for the full design and the build milestones. Read `docs/strategy.md` before writing any brief or setting any alert.**
@@ -48,7 +48,7 @@ All five milestones are done: the new system went live on 11 Oct 2026 (see `docs
 - **Read the state before writing a word.** Before any brief or any alert change: read `state/account.json`, `state/alerts.json` and the tail of `state/inbox.jsonl`. A position Nuno reported on Telegram an hour ago is real even if nothing else mentions it. (In the old setup a brief told him he was in cash an hour after he had bought, because only email was checked.)
 - **Prices come from Kraken.** Alerts fire on Kraken's BTC/EUR market, so Kraken's own API is the price source. CoinMarketCap is a fallback only, and a fallback reading is labelled as such.
 - **Every price Nuno might act on is given in both EUR and USD.** EUR is what the alerts run on; USD is how he thinks about BTC. State the EUR/USD rate used (derive it from Kraken's XBTUSD / XBTEUR, not FX spot).
-- **No em dash characters ("—") in anything Nuno reads**: Telegram messages, emails, briefs. He does not want text that reads as AI-written. Use commas, colons, full stops or parentheses.
+- **No em dash characters ("—") in anything Nuno reads**: Telegram messages, briefs. He does not want text that reads as AI-written. Use commas, colons, full stops or parentheses.
 - **Never change `docs/strategy.md` on your own.** Sizing, setups and risk limits were agreed with Nuno. Propose changes in the brief and wait for his answer.
 - **Not financial advice.** Every brief and every action message ends with that note.
 
@@ -69,7 +69,7 @@ All five milestones are done: the new system went live on 11 Oct 2026 (see `docs
 - Time alerts (`direction: "time"`, `at`, `level: null`) fire at a set time instead of a price: used for deadlines such as "be out before a tier-one print". A time action due in quiet hours waits until 06:30.
 - Action alerts carry Done / Not done buttons. Done marks the alert `done` (with `awaiting_fill: true` until he sends the price) and applies its `on_done`; Not done marks it `skipped`. A `/sold` or `/bought` report marks the latest matching `fired` alert done. Closing a position disables its remaining sell alerts. What acting on an alert means comes from its `trade` field, or else from the first word of its message (BUY / SELL / SELL HALF).
 - GitHub sometimes doesn't run the heartbeat at all (jobs queue, never start, no logs). Each run asks the GitHub API when the last successful run finished (`src/gaps.py`); after more than 15 minutes, the run checks every price in the gap and then sends one "Checks were down from X to Y" note (silent at night).
-- Every brief or event check pushed to `analyses/` also goes to Nuno as a short TLDR on Telegram (`notify-brief.yml`, `src/tldr.py`), built from the file's ACTION, Verdict, ACCOUNT, WHAT TO DO and ALERTS sections; a file changed after it was sent goes again, marked "updated".
+- Every brief or event check pushed to `analyses/` also goes to Nuno as a short TLDR on Telegram (`notify-brief.yml`, `src/tldr.py`), built from the file's ACTION, Verdict, ACCOUNT, WHAT TO DO and ALERTS sections, with a link to the full file; it is the only way briefs reach him (no email); a file changed after it was sent goes again, marked "updated".
 - Telegram replies wait for the next heartbeat (5 minutes, often more when GitHub runs late).
 - Before committing alerts: `python -m src.validate_alerts state/alerts.json`.
 - The daily brief: `docs/daily-brief.md`. Snapshot by hand: Actions > snapshot > Run workflow.

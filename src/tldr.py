@@ -4,8 +4,8 @@
 
 Runs when a push adds or changes analyses/*.md. For each such file it sends a
 few lines taken straight from the file (docs/brief-format.md): the action,
-the verdict, the position, today's steps and the alerts. The email keeps the
-detail. A file changed rather than added (a brief fixed after a late Telegram
+the verdict, the position, every step and the alerts, plus a link to the full
+file on GitHub. Telegram is the only channel: no email since 30 Nov 2026 (Nuno). A file changed rather than added (a brief fixed after a late Telegram
 report) is sent again, marked "updated".
 """
 
@@ -24,7 +24,7 @@ from src import quiet_hours, telegram
 from src.brief_email import NUMBERED, PRICE_ALERT, TIME_ALERT, inline, parse
 
 NFA = "Not financial advice."
-MAX_STEPS = 3
+REPO_URL = "https://github.com/nuno-gouveia/kraken-challenge-bot"
 
 
 def title(subject: str) -> str:
@@ -34,7 +34,14 @@ def title(subject: str) -> str:
     return s[:1].upper() + s[1:]
 
 
-def message(md: str, updated: bool = False) -> str:
+def full_link(path: str, ref: str = "main") -> str:
+    """Where the whole brief can be read (the repo is public)."""
+    server, repo = os.environ.get("GITHUB_SERVER_URL"), os.environ.get("GITHUB_REPOSITORY")
+    base = f"{server}/{repo}" if server and repo else REPO_URL
+    return f"{base}/blob/{ref}/{path}"
+
+
+def message(md: str, updated: bool = False, link: str | None = None) -> str:
     doc = parse(md)
     sections = {s["name"]: s["lines"] for s in doc["sections"]}
     lines = [f"<b>TLDR: {inline(title(doc['subject']))}</b>" + (" (updated)" if updated else "")]
@@ -50,9 +57,7 @@ def message(md: str, updated: bool = False) -> str:
     steps = [NUMBERED.match(x).group(2) for x in sections.get("WHAT TO DO", []) if NUMBERED.match(x)]
     if steps:
         lines.append("")
-        lines += [f"{i}. {inline(s)}" for i, s in enumerate(steps[:MAX_STEPS], 1)]
-        if len(steps) > MAX_STEPS:
-            lines.append(f"(+{len(steps) - MAX_STEPS} more in the email)")
+        lines += [f"{i}. {inline(s)}" for i, s in enumerate(steps, 1)]
 
     alerts = [x for x in sections.get("ALERTS THE BOT IS WATCHING", []) if PRICE_ALERT.match(x) or TIME_ALERT.match(x)]
     actions = [x for x in alerts if (PRICE_ALERT.match(x) or TIME_ALERT.match(x)).groups()[-1].strip().upper()
@@ -62,7 +67,8 @@ def message(md: str, updated: bool = False) -> str:
         lines.append(f"Alerts: {len(alerts)} watched, {len(actions)} that ask you to act (/alerts for the list).")
     else:
         lines.append("Alerts: none watched.")
-    lines.append("Full version in your email.")
+    if link:
+        lines.append(f'<a href="{link}">Full brief (the why, levels, sources)</a>')
     lines.append(NFA)
     return "\n".join(lines)
 
@@ -101,7 +107,7 @@ def main(argv: list[str] | None = None) -> int:
     session, failed = requests.Session(), False
     for status, path in files:
         with open(path) as f:
-            text = message(f.read(), updated=status == "M")
+            text = message(f.read(), updated=status == "M", link=full_link(path, args.after or "main"))
         if args.dry_run:
             print(f"--- {path} ---\n{text}")
             continue

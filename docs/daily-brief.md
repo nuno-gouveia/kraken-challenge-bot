@@ -17,7 +17,7 @@ pip install -q -r requirements.txt
 
 Read `config/brief.json`. **`mode` decides where the alerts go:**
 
-- `shadow`: write the plan to `state/alerts.proposed.json`. Do **not** touch `state/alerts.json`. The email subject starts with `[NEW SYSTEM, compare only]` and its first line says "Comparison run: act on your usual brief, not this one."
+- `shadow`: write the plan to `state/alerts.proposed.json`. Do **not** touch `state/alerts.json`. The subject line starts with `[NEW SYSTEM, compare only]` and the brief's first line says "Comparison run: act on your usual brief, not this one."
 - `live`: rewrite `state/alerts.json`. The heartbeat follows it from the next run and Nuno gets a Telegram summary of the new set.
 
 ## 1. Read the state before writing a word
@@ -35,7 +35,7 @@ From the alerts and the inbox, list: alerts that fired (and whether Nuno acted),
 
 ## 3. Research
 
-On the web: price action overnight, news, the macro calendar (what prints today after the email, and the next five days, with tier-one events marked), ETF flows, sentiment, liquidations (with their time window), open interest, and breadth across BTC, ETH, LINK, BCH, DOGE, SHIB (use the snapshot for the six).
+On the web: price action overnight, news, the macro calendar (what prints today after the brief, and the next five days, with tier-one events marked), ETF flows, sentiment, liquidations (with their time window), open interest, and breadth across BTC, ETH, LINK, BCH, DOGE, SHIB (use the snapshot for the six).
 
 ## 4. Decide
 
@@ -76,20 +76,19 @@ git pull --rebase origin main && git push origin HEAD:main
 
 If the push is rejected, pull with rebase and push again (the heartbeat commits every few minutes). If the rebase stops on a conflict in `state/` files, the heartbeat changed them after you read them: `git rebase --abort`, copy your brief file somewhere safe, `git reset --hard origin/main`, re-read `state/alerts.json` and `state/account.json`, re-apply your plan on top of the newer statuses (never drop a `fired`, `done`, `skipped` or `held` status, or a fill, the heartbeat wrote), validate, put the brief back, commit and push again.
 
-If you cannot push at all, still send the email, and say at the top that the alerts were NOT updated.
+Pushing the brief is what sends it: `notify-brief.yml` puts its TLDR on Telegram, with a link to the full file. If you cannot push at all, Nuno gets nothing and the alerts were NOT updated: retry for up to 10 minutes, then end the session with that failure as the first line of your reply.
 
-## 7b. Last check before sending
+## 7b. Last check before pushing
 
-Telegram reports can arrive while you write. Right before the email, start `heartbeat.yml` again, wait for it, and `git pull --rebase origin main`. If `state/inbox.jsonl`, `state/account.json` or `state/alerts.json` changed since you read them, re-read them and fix every part of the brief they touch (step 1, the account, the alerts table), commit as `brief: YYYY-MM-DD updated for <what>`, then send. Never send a brief that tells Nuno to do something the state shows he has already done.
+Telegram reports can arrive while you write. Right before the push of step 7 (it sends the brief), start `heartbeat.yml` again, wait for it, and `git pull --rebase origin main`. If `state/inbox.jsonl`, `state/account.json` or `state/alerts.json` changed since you read them, re-read them and fix every part of the brief they touch (step 1, the account, the alerts table), then commit and push. If a report arrives after the push, fix the file and push again as `brief: YYYY-MM-DD updated for <what>`: Telegram gets it again, marked "updated". Never send a brief that tells Nuno to do something the state shows he has already done.
 
-## 8. Email
+## 8. Format check (no email)
 
-Render the brief into the email. Don't write the HTML by hand: the script gives every brief the old briefs' look (blue action box with the account, bold day labels over numbered steps, a bordered alerts table, grey small print).
+Nuno reads the brief on Telegram only: **do not send an email** (Nuno, 30 Nov 2026). The TLDR comes from the pushed file, so before the push run the format check:
 
 ```
 python -m src.brief_email analyses/YYYY-MM-DD-brief.md --html /tmp/brief.html --text /tmp/brief.txt
 ```
 
-It prints the subject and refuses a brief with an em dash or without an ACTION line; fix the file and run it again. It relies on the brief following `docs/brief-format.md` exactly: section headings in capitals on their own line, numbered steps, alert lines as `- below EUR <n> / $<n>: <text>` or `- at <when>: <text>`.
+It refuses a brief with an em dash or without an ACTION line, and the Telegram TLDR relies on the same format (`docs/brief-format.md`): section headings in capitals on their own line, numbered steps, alert lines as `- below EUR <n> / $<n>: <text>` or `- at <when>: <text>`. Fix the file until it passes. The HTML it writes is not sent anywhere.
 
-Send with the Gmail connector to Nuno's own address (the connected account; find it from the From header of the newest message in Sent; never write it into the repo). Subject: the printed subject, with the shadow prefix in shadow mode. **`htmlBody`: the contents of `/tmp/brief.html`. `body`: the contents of `/tmp/brief.txt`.** Pass both, unchanged.

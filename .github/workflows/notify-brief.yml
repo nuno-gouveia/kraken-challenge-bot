@@ -1,7 +1,8 @@
 name: notify-brief
 
 # When a brief or an event check is pushed (analyses/*.md), send Nuno its
-# TLDR on Telegram. The email keeps the full version.
+# TLDR on Telegram, with a link to the full file. Telegram is the only
+# channel: no email since 30 Nov 2026 (Nuno).
 on:
   push:
     branches: [main]

@@ -11,9 +11,9 @@ Agreed with Nuno on 5 Oct 2026: **the old brief's layout, made shorter.** The ac
 - Don't repeat a number or a reason. Each one appears once, in its section.
 - Don't explain how you got a number unless sources disagree. Then say it in one line: "Kraken and CoinGecko differ by EUR 80; used Kraken."
 
-## The email
+## Where Nuno reads it
 
-The brief file is written as plain text in the template below; `src/brief_email.py` turns it into the email, styled like the old briefs. So the file must follow the template exactly: the `# subject` line first, the ACTION and Verdict lines, each section heading in capitals on its own line, steps numbered, alerts as `- below EUR <n> / $<n>: <text>`. **Bold** (`**...**`) and links (`[label](url)`) carry into the email.
+On Telegram only, since 30 Nov 2026: no email. Pushing the file sends a TLDR built from it (`src/tldr.py`: the action, verdict, position, every step and the alerts) with a link to the full file. `src/brief_email.py` checks the format. So the file must follow the template exactly: the `# subject` line first, the ACTION and Verdict lines, each section heading in capitals on its own line, steps numbered, alerts as `- below EUR <n> / $<n>: <text>`. **Bold** (`**...**`) and links (`[label](url)`) carry into the TLDR.
 
 ## Subject
 

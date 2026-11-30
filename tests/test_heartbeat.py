@@ -31,6 +31,7 @@ def assert_telegram_html(text):
     import re
 
     stripped = re.sub(r"</?b>", "", text)
+    stripped = re.sub(r'<a href="https://[^"<>&]+">|</a>', "", stripped)
     stripped = re.sub(r"&(lt|gt|amp|quot);", "", stripped)
     assert "<" not in stripped and ">" not in stripped and "&" not in stripped, text
     assert text.count("<b>") == text.count("</b>"), text

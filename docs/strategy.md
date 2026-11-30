@@ -90,7 +90,7 @@ The 2% risk per trade, the 40% cap, the escalation ladder and the 15% overnight 
 - **Breadth matters:** a BTC rally with the other five names flat or down is weak evidence. Read breadth over several days.
 - **One session does not vindicate or refute a multi-day call.** Check whether a move stayed before calling it news.
 
-## Brief format (the daily email)
+## Brief format (the daily brief, read on Telegram)
 
 **Changed with Nuno's agreement on 5 Oct 2026: the old brief's layout, made more concise.** The template, length limits and a worked example are in `docs/brief-format.md`. In short:
 
