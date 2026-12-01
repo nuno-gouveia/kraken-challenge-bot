@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T08:40:00Z",
+  "updated_at": "2026-12-01T08:40:00Z",
   "updated_by": "claude (daily brief)",
-  "eur_usd": 1.0916,
-  "note": "No position, no change. Only the flash dip is live, sized to $530 at a balance of $1,015.95. Spent 23 to 27 Nov flash alerts kept until they are 7 days old.",
+  "eur_usd": 1.0912,
+  "note": "No position, no change. Only the flash dip is live, sized to $530 at a balance of $1,015.95. Spent 23 to 27 Nov flash alerts kept until they are 7 days old (the 23 Nov set goes tomorrow).",
   "alerts": [
     {
       "id": "btc-watch-low",
