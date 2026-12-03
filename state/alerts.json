@@ -194,11 +194,11 @@
         "hold_h": 24,
         "act_within_min": 15,
         "risk_usd": 23,
-        "entry_eur": 52564.1
+        "entry_eur": 52641.9
       },
       "done_at": "2026-12-03T07:26:00Z",
       "done_via": "button",
-      "awaiting_fill": true
+      "awaiting_fill": false
     },
     {
       "pair": "XBTEUR",
@@ -212,8 +212,8 @@
       "flash_exit_of": "flash-20261203-0650",
       "id": "flash-20261203-0650-target",
       "direction": "above",
-      "level": 53600.0,
-      "level_usd_ref": 58004,
+      "level": 53650.0,
+      "level_usd_ref": 58058,
       "message": "SELL ALL your BTC at market now: the flash-dip target (+2%) is reached.",
       "on_done": {
         "arm": [],
@@ -235,8 +235,8 @@
       "flash_exit_of": "flash-20261203-0650",
       "id": "flash-20261203-0650-stop",
       "direction": "below",
-      "level": 50500.0,
-      "level_usd_ref": 54649,
+      "level": 50550.0,
+      "level_usd_ref": 54703,
       "message": "SELL ALL your BTC at market now: the flash-dip exit (-4%) is hit.",
       "on_done": {
         "arm": [],

@@ -34,3 +34,4 @@
 {"ts": "2026-11-27T15:40:48Z", "text": "[button] Done on flash-20261127-1500-target", "parsed": {"cmd": "button", "action": "done", "alert": "flash-20261127-1500-target"}, "update_id": 70508696}
 {"ts": "2026-11-27T16:03:33Z", "text": "/sold all at 59934", "parsed": {"dry": false, "cmd": "sold", "asset": "BTC", "amount": "all", "price": 59934.0, "price_ccy": "USD"}, "update_id": 70508697}
 {"ts": "2026-12-03T06:50:50Z", "text": "[button] Done on flash-20261203-0650", "parsed": {"cmd": "button", "action": "done", "alert": "flash-20261203-0650"}, "update_id": 70508698}
+{"ts": "2026-12-03T07:26:24Z", "text": "/bought 530 at 56971", "parsed": {"dry": false, "cmd": "bought", "asset": "BTC", "usd": 530.0, "price": 56971.0, "price_ccy": "USD"}, "update_id": 70508699}

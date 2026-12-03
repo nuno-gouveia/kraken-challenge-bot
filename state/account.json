@@ -8,8 +8,19 @@
   },
   "balance_usd": 1015.95,
   "balance_basis": "cost basis; equity varies with the open position",
-  "cash_usd": 1015.95,
-  "positions": [],
+  "cash_usd": 485.95,
+  "positions": [
+    {
+      "id": "trade-7",
+      "asset": "BTC",
+      "side": "long",
+      "size_usd": 530.0,
+      "entry_usd": 56971.0,
+      "qty_btc": 0.00930298,
+      "opened_at": "2026-12-03T07:30:47Z",
+      "entry_eur_approx": 52642
+    }
+  ],
   "closed_trades": [
     {
       "id": "trade-1",
@@ -63,7 +74,7 @@
       "result_usd": 7.66
     }
   ],
-  "last_confirmed_at": "2026-11-27T16:05:47Z",
+  "last_confirmed_at": "2026-12-03T07:30:47Z",
   "last_confirmed_via": "telegram",
-  "last_confirmed_text": "/sold all at 59934"
+  "last_confirmed_text": "/bought 530 at 56971"
 }
