@@ -174,7 +174,7 @@
       "kind": "action",
       "trade": "buy",
       "message": "BUY $530 of BTC at market now (flash dip).",
-      "status": "fired",
+      "status": "done",
       "armed_at": "2026-12-03T06:50:49Z",
       "fired_at": "2026-12-03T06:50:49Z",
       "fired_source": "kraken",
@@ -193,7 +193,80 @@
         "stop": 0.04,
         "hold_h": 24,
         "act_within_min": 15,
-        "risk_usd": 23
+        "risk_usd": 23,
+        "entry_eur": 52564.1
+      },
+      "done_at": "2026-12-03T07:26:00Z",
+      "done_via": "button",
+      "awaiting_fill": true
+    },
+    {
+      "pair": "XBTEUR",
+      "kind": "action",
+      "trade": "sell_all",
+      "status": "armed",
+      "armed_at": "2026-12-03T07:26:00Z",
+      "valid_from": null,
+      "valid_until": null,
+      "guard_band": null,
+      "flash_exit_of": "flash-20261203-0650",
+      "id": "flash-20261203-0650-target",
+      "direction": "above",
+      "level": 53600.0,
+      "level_usd_ref": 58004,
+      "message": "SELL ALL your BTC at market now: the flash-dip target (+2%) is reached.",
+      "on_done": {
+        "arm": [],
+        "disarm": [
+          "flash-20261203-0650-stop",
+          "flash-20261203-0650-time"
+        ]
+      }
+    },
+    {
+      "pair": "XBTEUR",
+      "kind": "action",
+      "trade": "sell_all",
+      "status": "armed",
+      "armed_at": "2026-12-03T07:26:00Z",
+      "valid_from": null,
+      "valid_until": null,
+      "guard_band": null,
+      "flash_exit_of": "flash-20261203-0650",
+      "id": "flash-20261203-0650-stop",
+      "direction": "below",
+      "level": 50500.0,
+      "level_usd_ref": 54649,
+      "message": "SELL ALL your BTC at market now: the flash-dip exit (-4%) is hit.",
+      "on_done": {
+        "arm": [],
+        "disarm": [
+          "flash-20261203-0650-target",
+          "flash-20261203-0650-time"
+        ]
+      }
+    },
+    {
+      "pair": "XBTEUR",
+      "kind": "action",
+      "trade": "sell_all",
+      "status": "armed",
+      "armed_at": "2026-12-03T07:26:00Z",
+      "valid_from": null,
+      "valid_until": null,
+      "guard_band": null,
+      "flash_exit_of": "flash-20261203-0650",
+      "id": "flash-20261203-0650-time",
+      "direction": "time",
+      "level": null,
+      "at": "2026-12-04T07:26:00Z",
+      "message": "SELL ALL your BTC at market now: 24 hours since the flash-dip buy.",
+      "on_done": {
+        "arm": [],
+        "disarm": [
+          "flash-20261203-0650-target",
+          "flash-20261203-0650-stop"
+        ]
       }
     }
   ]
