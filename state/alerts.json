@@ -164,6 +164,37 @@
         ]
       },
       "disabled_reason": "on_done of flash-20261127-1500-target"
+    },
+    {
+      "id": "flash-20261203-0650",
+      "pair": "XBTEUR",
+      "direction": "time",
+      "at": "2026-12-03T06:50:49Z",
+      "level": null,
+      "kind": "action",
+      "trade": "buy",
+      "message": "BUY $530 of BTC at market now (flash dip).",
+      "status": "fired",
+      "armed_at": "2026-12-03T06:50:49Z",
+      "fired_at": "2026-12-03T06:50:49Z",
+      "fired_source": "kraken",
+      "valid_from": null,
+      "valid_until": null,
+      "guard_band": null,
+      "on_done": null,
+      "flash": {
+        "high_eur": 54999.7,
+        "high_at": "2026-12-03T02:04:00Z",
+        "signal_eur": 52564.1,
+        "fall": 0.0443,
+        "size_usd": 530.0,
+        "eur_usd": 1.08216,
+        "target": 0.02,
+        "stop": 0.04,
+        "hold_h": 24,
+        "act_within_min": 15,
+        "risk_usd": 23
+      }
     }
   ]
 }
