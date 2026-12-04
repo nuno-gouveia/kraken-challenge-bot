@@ -37,3 +37,4 @@
 {"ts": "2026-12-03T07:26:24Z", "text": "/bought 530 at 56971", "parsed": {"dry": false, "cmd": "bought", "asset": "BTC", "usd": 530.0, "price": 56971.0, "price_ccy": "USD"}, "update_id": 70508699}
 {"ts": "2026-12-03T09:41:56Z", "text": "This will still bounce", "parsed": {"dry": false, "cmd": "unknown"}, "update_id": 70508700}
 {"ts": "2026-12-04T18:29:08Z", "text": "The challenge ended. Close the bot", "parsed": {"dry": false, "cmd": "unknown"}, "update_id": 70508701}
+{"ts": "2026-12-04T18:31:29Z", "text": "I have gone below 950. The challenge failed", "parsed": {"dry": false, "cmd": "unknown"}, "update_id": 70508702}
