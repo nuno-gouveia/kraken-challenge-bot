@@ -172,7 +172,7 @@
       "kind": "action",
       "trade": "sell_all",
       "message": "SELL ALL your BTC at market now: at this price your account is at the $950 fail line.",
-      "status": "armed",
+      "status": "fired",
       "armed_at": "2026-12-04T08:14:06Z",
       "valid_from": null,
       "valid_until": null,
@@ -182,7 +182,9 @@
         "disarm": [
           "flash-20261203-0650-target"
         ]
-      }
+      },
+      "fired_at": "2026-12-04T18:00:47Z",
+      "fired_source": "kraken"
     }
   ]
 }
