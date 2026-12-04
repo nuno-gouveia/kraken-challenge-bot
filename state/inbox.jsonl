@@ -36,3 +36,4 @@
 {"ts": "2026-12-03T06:50:50Z", "text": "[button] Done on flash-20261203-0650", "parsed": {"cmd": "button", "action": "done", "alert": "flash-20261203-0650"}, "update_id": 70508698}
 {"ts": "2026-12-03T07:26:24Z", "text": "/bought 530 at 56971", "parsed": {"dry": false, "cmd": "bought", "asset": "BTC", "usd": 530.0, "price": 56971.0, "price_ccy": "USD"}, "update_id": 70508699}
 {"ts": "2026-12-03T09:41:56Z", "text": "This will still bounce", "parsed": {"dry": false, "cmd": "unknown"}, "update_id": 70508700}
+{"ts": "2026-12-04T18:29:08Z", "text": "The challenge ended. Close the bot", "parsed": {"dry": false, "cmd": "unknown"}, "update_id": 70508701}
