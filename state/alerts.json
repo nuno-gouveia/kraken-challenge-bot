@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T08:20:00Z",
+  "updated_at": "2026-12-04T08:14:06Z",
   "updated_by": "claude (daily brief)",
-  "eur_usd": 1.08185,
-  "note": "Flash buy trade-7 open ($530 at $56,971). Its three exits stay as the bot set them; the 24h time exit (Fri 4 Dec 07:26 UTC) is before the jobs report at 13:30 UTC, so no extra deadline. The 27 Nov flash set goes on 4 Dec.",
+  "eur_usd": 1.07983,
+  "note": "Trade-7 still open after both exits fired (stop 3 Dec 09:40 UTC, 24h 4 Dec 07:30 UTC); brief says sell all now, before the 13:30 jobs report. Added a sell alert at the $950 floor price. The 27 Nov flash set was dropped (7 days).",
   "alerts": [
     {
       "id": "btc-watch-low",
@@ -54,116 +54,6 @@
       "on_done": null,
       "fired_at": "2026-10-07T02:01:33Z",
       "fired_source": "kraken"
-    },
-    {
-      "id": "flash-20261127-1500",
-      "pair": "XBTEUR",
-      "direction": "time",
-      "at": "2026-11-27T15:00:46Z",
-      "level": null,
-      "kind": "action",
-      "trade": "buy",
-      "message": "BUY $470 of BTC at market now (flash dip).",
-      "status": "done",
-      "armed_at": "2026-11-27T15:00:46Z",
-      "fired_at": "2026-11-27T15:00:46Z",
-      "fired_source": "kraken",
-      "valid_from": null,
-      "valid_until": null,
-      "guard_band": null,
-      "on_done": null,
-      "flash": {
-        "high_eur": 56379.2,
-        "high_at": "2026-11-27T09:38:00Z",
-        "signal_eur": 53861.3,
-        "fall": 0.0447,
-        "size_usd": 470.0,
-        "eur_usd": 1.09453,
-        "target": 0.02,
-        "stop": 0.04,
-        "hold_h": 24,
-        "act_within_min": 15,
-        "risk_usd": 20,
-        "entry_eur": 53906.6
-      },
-      "done_at": "2026-11-27T15:05:51Z",
-      "done_via": "telegram report"
-    },
-    {
-      "pair": "XBTEUR",
-      "kind": "action",
-      "trade": "sell_all",
-      "status": "done",
-      "armed_at": "2026-11-27T15:05:51Z",
-      "valid_from": null,
-      "valid_until": null,
-      "guard_band": null,
-      "flash_exit_of": "flash-20261127-1500",
-      "id": "flash-20261127-1500-target",
-      "direction": "above",
-      "level": 54950.0,
-      "level_usd_ref": 60144,
-      "message": "SELL ALL your BTC at market now: the flash-dip target (+2%) is reached.",
-      "on_done": {
-        "arm": [],
-        "disarm": [
-          "flash-20261127-1500-stop",
-          "flash-20261127-1500-time"
-        ]
-      },
-      "fired_at": "2026-11-27T15:40:48Z",
-      "fired_source": "kraken",
-      "done_at": "2026-11-27T16:05:47Z",
-      "done_via": "button",
-      "awaiting_fill": false
-    },
-    {
-      "pair": "XBTEUR",
-      "kind": "action",
-      "trade": "sell_all",
-      "status": "disabled",
-      "armed_at": "2026-11-27T15:05:51Z",
-      "valid_from": null,
-      "valid_until": null,
-      "guard_band": null,
-      "flash_exit_of": "flash-20261127-1500",
-      "id": "flash-20261127-1500-stop",
-      "direction": "below",
-      "level": 51800.0,
-      "level_usd_ref": 56697,
-      "message": "SELL ALL your BTC at market now: the flash-dip exit (-4%) is hit.",
-      "on_done": {
-        "arm": [],
-        "disarm": [
-          "flash-20261127-1500-target",
-          "flash-20261127-1500-time"
-        ]
-      },
-      "disabled_reason": "on_done of flash-20261127-1500-target"
-    },
-    {
-      "pair": "XBTEUR",
-      "kind": "action",
-      "trade": "sell_all",
-      "status": "disabled",
-      "armed_at": "2026-11-27T15:05:51Z",
-      "valid_from": null,
-      "valid_until": null,
-      "guard_band": null,
-      "flash_exit_of": "flash-20261127-1500",
-      "id": "flash-20261127-1500-time",
-      "direction": "time",
-      "level": null,
-      "at": "2026-11-28T15:05:51Z",
-      "message": "SELL ALL your BTC at market now: 24 hours since the flash-dip buy.",
-      "on_done": {
-        "arm": [],
-        "disarm": [
-          "flash-20261127-1500-target",
-          "flash-20261127-1500-stop"
-        ]
-      },
-      "disabled_reason": "on_done of flash-20261127-1500-target"
     },
     {
       "id": "flash-20261203-0650",
@@ -272,6 +162,27 @@
       },
       "fired_at": "2026-12-04T07:30:54Z",
       "fired_source": "kraken"
+    },
+    {
+      "id": "btc-floor-20261204",
+      "pair": "XBTEUR",
+      "direction": "below",
+      "level": 46200,
+      "level_usd_ref": 49888,
+      "kind": "action",
+      "trade": "sell_all",
+      "message": "SELL ALL your BTC at market now: at this price your account is at the $950 fail line.",
+      "status": "armed",
+      "armed_at": "2026-12-04T08:14:06Z",
+      "valid_from": null,
+      "valid_until": null,
+      "guard_band": null,
+      "on_done": {
+        "arm": [],
+        "disarm": [
+          "flash-20261203-0650-target"
+        ]
+      }
     }
   ]
 }
