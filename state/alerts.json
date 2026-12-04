@@ -252,7 +252,7 @@
       "pair": "XBTEUR",
       "kind": "action",
       "trade": "sell_all",
-      "status": "armed",
+      "status": "fired",
       "armed_at": "2026-12-03T07:26:00Z",
       "valid_from": null,
       "valid_until": null,
@@ -269,7 +269,9 @@
           "flash-20261203-0650-target",
           "flash-20261203-0650-stop"
         ]
-      }
+      },
+      "fired_at": "2026-12-04T07:30:54Z",
+      "fired_source": "kraken"
     }
   ]
 }
