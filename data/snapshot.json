@@ -1,83 +1,83 @@
 {
-  "fetched_at": "2026-12-03T07:24:36Z",
+  "fetched_at": "2026-12-04T08:12:22Z",
   "source": "Kraken public API (OHLC 1440 and 60 minute)",
   "notes": "Daily indicators use closed UTC daily candles only; open_candle is today's, still moving. change_24h_pct is against the open of the hourly candle 24 hours back; change_7d_pct against the daily close seven days back.",
-  "eur_usd": 1.08185,
+  "eur_usd": 1.07983,
   "assets": {
     "BTC": {
       "USD": {
         "pair": "XBTUSD",
-        "last": 56211.3,
-        "change_24h_pct": -6.03,
-        "high_24h": 60682.3,
-        "low_24h": 56000.2,
-        "change_7d_pct": -6.89,
+        "last": 50510.2,
+        "change_24h_pct": -9.9,
+        "high_24h": 55888.8,
+        "low_24h": 50101.0,
+        "change_7d_pct": -16.51,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 58865.9,
-          "high": 59557.2,
-          "low": 56000.2,
-          "last": 56202.2
+          "date": "2026-12-04",
+          "open": 52760.7,
+          "high": 53518.3,
+          "low": 50101.0,
+          "last": 50533.7
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 58865.8,
+          "last_closed_date": "2026-12-03",
+          "last_close": 52760.7,
           "closed_candles": 720,
-          "rsi14": 27.12,
-          "atr14": 2761.94,
-          "atr14_pct": 4.69,
-          "ema20": 62713.574,
-          "ema50": 68926.138,
-          "ema200": 73651.677,
+          "rsi14": 18.21,
+          "atr14": 3195.04,
+          "atr14_pct": 6.06,
+          "ema20": 61765.682,
+          "ema50": 68292.2,
+          "ema200": 73443.404,
           "bollinger_20_2": {
-            "middle": 61566.025,
-            "upper": 66670.848,
-            "lower": 56461.202,
-            "width_pct": 16.58,
-            "percent_b": 0.236
+            "middle": 60792.265,
+            "upper": 66294.419,
+            "lower": 55290.111,
+            "width_pct": 18.1,
+            "percent_b": -0.23
           },
           "macd_12_26_9": {
-            "macd": -3703.87,
-            "signal": -4102.88,
-            "histogram": 399.004
+            "macd": -4056.09,
+            "signal": -4093.52,
+            "histogram": 37.4326
           }
         }
       },
       "EUR": {
         "pair": "XBTEUR",
-        "last": 51958.7,
-        "change_24h_pct": -5.66,
-        "high_24h": 55862.2,
-        "low_24h": 51772.0,
-        "change_7d_pct": -5.6,
+        "last": 46776.2,
+        "change_24h_pct": -9.8,
+        "high_24h": 51711.8,
+        "low_24h": 46400.1,
+        "change_7d_pct": -15.2,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 54338.1,
-          "high": 54999.7,
-          "low": 51772.0,
-          "last": 51954.8
+          "date": "2026-12-04",
+          "open": 48821.4,
+          "high": 49539.0,
+          "low": 46400.1,
+          "last": 46750.1
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 54287.0,
+          "last_closed_date": "2026-12-03",
+          "last_close": 48821.4,
           "closed_candles": 720,
-          "rsi14": 29.81,
-          "atr14": 2478.85,
-          "atr14_pct": 4.57,
-          "ema20": 57186.058,
-          "ema50": 62151.944,
-          "ema200": 64930.019,
+          "rsi14": 19.87,
+          "atr14": 2881.76,
+          "atr14_pct": 5.9,
+          "ema20": 56389.424,
+          "ema50": 61629.178,
+          "ema200": 64769.483,
           "bollinger_20_2": {
-            "middle": 56217.855,
-            "upper": 60529.704,
-            "lower": 51906.006,
-            "width_pct": 15.34,
-            "percent_b": 0.276
+            "middle": 55561.175,
+            "upper": 60168.308,
+            "lower": 50954.042,
+            "width_pct": 16.58,
+            "percent_b": -0.231
           },
           "macd_12_26_9": {
-            "macd": -3007.58,
-            "signal": -3375.52,
-            "histogram": 367.948
+            "macd": -3316.54,
+            "signal": -3363.73,
+            "histogram": 47.1905
           }
         }
       }
@@ -85,77 +85,77 @@
     "ETH": {
       "USD": {
         "pair": "ETHUSD",
-        "last": 1579.69,
-        "change_24h_pct": -5.19,
-        "high_24h": 1696.55,
-        "low_24h": 1565.57,
-        "change_7d_pct": -6.56,
+        "last": 1544.25,
+        "change_24h_pct": -1.95,
+        "high_24h": 1661.5,
+        "low_24h": 1475.48,
+        "change_7d_pct": -8.5,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 1645.37,
-          "high": 1668.91,
-          "low": 1565.57,
-          "last": 1580.19
+          "date": "2026-12-04",
+          "open": 1611.6,
+          "high": 1624.09,
+          "low": 1531.61,
+          "last": 1544.33
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 1645.02,
+          "last_closed_date": "2026-12-03",
+          "last_close": 1611.36,
           "closed_candles": 720,
-          "rsi14": 28.44,
-          "atr14": 94.1486,
-          "atr14_pct": 5.72,
-          "ema20": 1761.3906,
-          "ema50": 1987.5952,
-          "ema200": 2196.1996,
+          "rsi14": 26.32,
+          "atr14": 101.24,
+          "atr14_pct": 6.28,
+          "ema20": 1747.102,
+          "ema50": 1972.8408,
+          "ema200": 2190.3461,
           "bollinger_20_2": {
-            "middle": 1721.0645,
-            "upper": 1878.5169,
-            "lower": 1563.6121,
-            "width_pct": 18.3,
-            "percent_b": 0.259
+            "middle": 1705.268,
+            "upper": 1838.2881,
+            "lower": 1572.2479,
+            "width_pct": 15.6,
+            "percent_b": 0.147
           },
           "macd_12_26_9": {
-            "macd": -123.792,
-            "signal": -139.651,
-            "histogram": 15.859
+            "macd": -121.104,
+            "signal": -135.942,
+            "histogram": 14.8375
           }
         }
       },
       "EUR": {
         "pair": "ETHEUR",
-        "last": 1459.97,
-        "change_24h_pct": -4.84,
-        "high_24h": 1561.02,
-        "low_24h": 1445.46,
-        "change_7d_pct": -5.29,
+        "last": 1429.86,
+        "change_24h_pct": -1.73,
+        "high_24h": 1540.33,
+        "low_24h": 1365.36,
+        "change_7d_pct": -7.07,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 1517.98,
-          "high": 1540.43,
-          "low": 1445.46,
-          "last": 1459.97
+          "date": "2026-12-04",
+          "open": 1491.18,
+          "high": 1502.12,
+          "low": 1419.4,
+          "last": 1429.86
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 1517.14,
+          "last_closed_date": "2026-12-03",
+          "last_close": 1490.44,
           "closed_candles": 720,
-          "rsi14": 31.04,
-          "atr14": 83.0529,
-          "atr14_pct": 5.47,
-          "ema20": 1605.974,
-          "ema50": 1791.2012,
-          "ema200": 1934.7244,
+          "rsi14": 28.97,
+          "atr14": 89.6256,
+          "atr14_pct": 6.01,
+          "ema20": 1594.9708,
+          "ema50": 1779.4066,
+          "ema200": 1930.2743,
           "bollinger_20_2": {
-            "middle": 1571.666,
-            "upper": 1706.21,
-            "lower": 1437.122,
-            "width_pct": 17.12,
-            "percent_b": 0.297
+            "middle": 1558.6635,
+            "upper": 1669.793,
+            "lower": 1447.534,
+            "width_pct": 14.26,
+            "percent_b": 0.193
           },
           "macd_12_26_9": {
-            "macd": -102.122,
-            "signal": -116.601,
-            "histogram": 14.4792
+            "macd": -99.265,
+            "signal": -113.134,
+            "histogram": 13.8691
           }
         }
       }
@@ -163,77 +163,77 @@
     "LINK": {
       "USD": {
         "pair": "LINKUSD",
-        "last": 8.59575,
-        "change_24h_pct": -3.47,
-        "high_24h": 9.02977,
-        "low_24h": 8.55705,
-        "change_7d_pct": -4.97,
+        "last": 8.46444,
+        "change_24h_pct": -1.1,
+        "high_24h": 8.81587,
+        "low_24h": 8.1392,
+        "change_7d_pct": -8.68,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 8.84423,
-          "high": 8.93248,
-          "low": 8.55705,
-          "last": 8.59575
+          "date": "2026-12-04",
+          "open": 8.58568,
+          "high": 8.72352,
+          "low": 8.38134,
+          "last": 8.46444
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 8.84059,
+          "last_closed_date": "2026-12-03",
+          "last_close": 8.58917,
           "closed_candles": 720,
-          "rsi14": 38.23,
-          "atr14": 0.545631,
-          "atr14_pct": 6.17,
-          "ema20": 9.2999046,
-          "ema50": 10.179387,
-          "ema200": 10.63713,
+          "rsi14": 35.23,
+          "atr14": 0.56332,
+          "atr14_pct": 6.56,
+          "ema20": 9.2322156,
+          "ema50": 10.117025,
+          "ema200": 10.616538,
           "bollinger_20_2": {
-            "middle": 9.056026,
-            "upper": 9.6286779,
-            "lower": 8.4833741,
-            "width_pct": 12.65,
-            "percent_b": 0.312
+            "middle": 8.993118,
+            "upper": 9.4731795,
+            "lower": 8.5130565,
+            "width_pct": 10.68,
+            "percent_b": 0.079
           },
           "macd_12_26_9": {
-            "macd": -0.416562,
-            "signal": -0.510607,
-            "histogram": 0.0940446
+            "macd": -0.425286,
+            "signal": -0.493543,
+            "histogram": 0.0682566
           }
         }
       },
       "EUR": {
         "pair": "LINKEUR",
-        "last": 7.93627,
-        "change_24h_pct": -3.04,
-        "high_24h": 8.32043,
-        "low_24h": 7.91183,
-        "change_7d_pct": -3.84,
+        "last": 7.81624,
+        "change_24h_pct": -1.1,
+        "high_24h": 8.14505,
+        "low_24h": 7.52425,
+        "change_7d_pct": -7.51,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 8.15203,
-          "high": 8.2466,
-          "low": 7.91183,
-          "last": 7.93627
+          "date": "2026-12-04",
+          "open": 7.94229,
+          "high": 8.07381,
+          "low": 7.77397,
+          "last": 7.81624
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 8.14765,
+          "last_closed_date": "2026-12-03",
+          "last_close": 7.94537,
           "closed_candles": 720,
-          "rsi14": 40.21,
-          "atr14": 0.488186,
-          "atr14_pct": 5.99,
-          "ema20": 8.4805201,
-          "ema50": 9.1774214,
-          "ema200": 9.3825979,
+          "rsi14": 37.37,
+          "atr14": 0.504912,
+          "atr14_pct": 6.35,
+          "ema20": 8.4295534,
+          "ema50": 9.1291056,
+          "ema200": 9.3681064,
           "bollinger_20_2": {
-            "middle": 8.2681365,
-            "upper": 8.7683134,
-            "lower": 7.7679596,
-            "width_pct": 12.1,
-            "percent_b": 0.38
+            "middle": 8.21834,
+            "upper": 8.6312128,
+            "lower": 7.8054672,
+            "width_pct": 10.05,
+            "percent_b": 0.169
           },
           "macd_12_26_9": {
-            "macd": -0.325078,
-            "signal": -0.411087,
-            "histogram": 0.0860084
+            "macd": -0.330602,
+            "signal": -0.39499,
+            "histogram": 0.0643876
           }
         }
       }
@@ -241,77 +241,77 @@
     "BCH": {
       "USD": {
         "pair": "BCHUSD",
-        "last": 200.62,
-        "change_24h_pct": -6.27,
-        "high_24h": 217.0,
-        "low_24h": 200.62,
-        "change_7d_pct": -2.39,
+        "last": 198.38,
+        "change_24h_pct": -1.65,
+        "high_24h": 212.41,
+        "low_24h": 190.7,
+        "change_7d_pct": -5.38,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 213.52,
-          "high": 217.0,
-          "low": 200.62,
-          "last": 200.62
+          "date": "2026-12-04",
+          "open": 207.51,
+          "high": 209.22,
+          "low": 197.3,
+          "last": 198.38
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 213.25,
+          "last_closed_date": "2026-12-03",
+          "last_close": 207.19,
           "closed_candles": 720,
-          "rsi14": 43.58,
-          "atr14": 12.1476,
-          "atr14_pct": 5.7,
-          "ema20": 214.87041,
-          "ema50": 235.04156,
-          "ema200": 281.34226,
+          "rsi14": 39.3,
+          "atr14": 13.1585,
+          "atr14_pct": 6.35,
+          "ema20": 214.13894,
+          "ema50": 233.94934,
+          "ema200": 280.59722,
           "bollinger_20_2": {
-            "middle": 207.0385,
-            "upper": 220.09671,
-            "lower": 193.98029,
-            "width_pct": 12.61,
-            "percent_b": 0.738
+            "middle": 206.3245,
+            "upper": 217.58632,
+            "lower": 195.06268,
+            "width_pct": 10.92,
+            "percent_b": 0.538
           },
           "macd_12_26_9": {
-            "macd": -9.20807,
-            "signal": -13.0166,
-            "histogram": 3.80853
+            "macd": -8.78205,
+            "signal": -12.1697,
+            "histogram": 3.38764
           }
         }
       },
       "EUR": {
         "pair": "BCHEUR",
-        "last": 185.54,
-        "change_24h_pct": -5.58,
-        "high_24h": 200.3,
-        "low_24h": 185.4,
-        "change_7d_pct": -0.59,
+        "last": 183.37,
+        "change_24h_pct": -1.85,
+        "high_24h": 196.13,
+        "low_24h": 176.5,
+        "change_7d_pct": -4.08,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 196.82,
-          "high": 200.3,
-          "low": 185.4,
-          "last": 185.54
+          "date": "2026-12-04",
+          "open": 192.05,
+          "high": 193.64,
+          "low": 182.78,
+          "last": 183.37
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 197.33,
+          "last_closed_date": "2026-12-03",
+          "last_close": 191.9,
           "closed_candles": 720,
-          "rsi14": 47.23,
-          "atr14": 10.8202,
-          "atr14_pct": 5.48,
-          "ema20": 195.93037,
-          "ema50": 211.85937,
-          "ema200": 247.22739,
+          "rsi14": 42.92,
+          "atr14": 11.7473,
+          "atr14_pct": 6.12,
+          "ema20": 195.54652,
+          "ema50": 211.07665,
+          "ema200": 246.67076,
           "bollinger_20_2": {
-            "middle": 189.061,
-            "upper": 201.28227,
-            "lower": 176.83973,
-            "width_pct": 12.93,
-            "percent_b": 0.838
+            "middle": 188.619,
+            "upper": 199.70549,
+            "lower": 177.53251,
+            "width_pct": 11.76,
+            "percent_b": 0.648
           },
           "macd_12_26_9": {
-            "macd": -7.03729,
-            "signal": -10.5749,
-            "histogram": 3.53762
+            "macd": -6.57602,
+            "signal": -9.77513,
+            "histogram": 3.19911
           }
         }
       }
@@ -319,77 +319,77 @@
     "DOGE": {
       "USD": {
         "pair": "XDGUSD",
-        "last": 0.0555174,
-        "change_24h_pct": -6.59,
-        "high_24h": 0.060267,
-        "low_24h": 0.0553812,
-        "change_7d_pct": -0.84,
+        "last": 0.0552866,
+        "change_24h_pct": -0.48,
+        "high_24h": 0.0576426,
+        "low_24h": 0.0525,
+        "change_7d_pct": -1.98,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 0.0577265,
-          "high": 0.0582258,
-          "low": 0.0553812,
-          "last": 0.0555174
+          "date": "2026-12-04",
+          "open": 0.0563386,
+          "high": 0.0574864,
+          "low": 0.05492,
+          "last": 0.0552866
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 0.0577168,
+          "last_closed_date": "2026-12-03",
+          "last_close": 0.0562829,
           "closed_candles": 720,
-          "rsi14": 39.18,
-          "atr14": 0.00355069,
-          "atr14_pct": 6.15,
-          "ema20": 0.059588705,
-          "ema50": 0.066910083,
-          "ema200": 0.082876556,
+          "rsi14": 36.16,
+          "atr14": 0.00370605,
+          "atr14_pct": 6.58,
+          "ema20": 0.059273866,
+          "ema50": 0.066493331,
+          "ema200": 0.082609225,
           "bollinger_20_2": {
-            "middle": 0.057679155,
-            "upper": 0.062148256,
-            "lower": 0.053210054,
-            "width_pct": 15.5,
-            "percent_b": 0.504
+            "middle": 0.05727023,
+            "upper": 0.060509692,
+            "lower": 0.054030768,
+            "width_pct": 11.31,
+            "percent_b": 0.348
           },
           "macd_12_26_9": {
-            "macd": -0.00318775,
-            "signal": -0.00417951,
-            "histogram": 0.000991763
+            "macd": -0.00308728,
+            "signal": -0.00396107,
+            "histogram": 0.000873783
           }
         }
       },
       "EUR": {
         "pair": "XDGEUR",
-        "last": 0.0513026,
-        "change_24h_pct": -6.2,
-        "high_24h": 0.0554072,
-        "low_24h": 0.0511859,
-        "change_7d_pct": 0.52,
+        "last": 0.0511257,
+        "change_24h_pct": -0.39,
+        "high_24h": 0.0532643,
+        "low_24h": 0.0485452,
+        "change_7d_pct": -0.57,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 0.0532286,
-          "high": 0.0537634,
-          "low": 0.0511859,
-          "last": 0.0513026
+          "date": "2026-12-04",
+          "open": 0.052139,
+          "high": 0.0532151,
+          "low": 0.0508963,
+          "last": 0.0511257
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 0.0532353,
+          "last_closed_date": "2026-12-03",
+          "last_close": 0.0520923,
           "closed_candles": 720,
-          "rsi14": 41.61,
-          "atr14": 0.00296845,
-          "atr14_pct": 5.58,
-          "ema20": 0.054354283,
-          "ema50": 0.060301535,
-          "ema200": 0.07289343,
+          "rsi14": 38.78,
+          "atr14": 0.00312915,
+          "atr14_pct": 6.01,
+          "ema20": 0.054138856,
+          "ema50": 0.059979604,
+          "ema200": 0.072684033,
           "bollinger_20_2": {
-            "middle": 0.052680315,
-            "upper": 0.056639971,
-            "lower": 0.048720659,
-            "width_pct": 15.03,
-            "percent_b": 0.57
+            "middle": 0.05236247,
+            "upper": 0.055309998,
+            "lower": 0.049414942,
+            "width_pct": 11.26,
+            "percent_b": 0.454
           },
           "macd_12_26_9": {
-            "macd": -0.00253692,
-            "signal": -0.0034471,
-            "histogram": 0.000910179
+            "macd": -0.00242972,
+            "signal": -0.00324362,
+            "histogram": 0.000813901
           }
         }
       }
@@ -397,77 +397,77 @@
     "SHIB": {
       "USD": {
         "pair": "SHIBUSD",
-        "last": 3.492e-06,
-        "change_24h_pct": -3.96,
-        "high_24h": 3.7e-06,
-        "low_24h": 3.49e-06,
-        "change_7d_pct": -2.65,
+        "last": 3.437e-06,
+        "change_24h_pct": -1.86,
+        "high_24h": 3.585e-06,
+        "low_24h": 3.307e-06,
+        "change_7d_pct": -5.13,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 3.598e-06,
-          "high": 3.637e-06,
-          "low": 3.49e-06,
-          "last": 3.492e-06
+          "date": "2026-12-04",
+          "open": 3.491e-06,
+          "high": 3.547e-06,
+          "low": 3.412e-06,
+          "last": 3.437e-06
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 3.601e-06,
+          "last_closed_date": "2026-12-03",
+          "last_close": 3.498e-06,
           "closed_candles": 720,
-          "rsi14": 35.38,
-          "atr14": 1.93935e-07,
-          "atr14_pct": 5.39,
-          "ema20": 3.7902401e-06,
-          "ema50": 4.2375058e-06,
-          "ema200": 5.1012797e-06,
+          "rsi14": 32.23,
+          "atr14": 2.03654e-07,
+          "atr14_pct": 5.82,
+          "ema20": 3.7624077e-06,
+          "ema50": 4.2085056e-06,
+          "ema200": 5.0850913e-06,
           "bollinger_20_2": {
-            "middle": 3.7158e-06,
-            "upper": 4.0566258e-06,
-            "lower": 3.3749742e-06,
-            "width_pct": 18.34,
-            "percent_b": 0.332
+            "middle": 3.6782e-06,
+            "upper": 3.9290399e-06,
+            "lower": 3.4273601e-06,
+            "width_pct": 13.64,
+            "percent_b": 0.141
           },
           "macd_12_26_9": {
-            "macd": -2.22986e-07,
-            "signal": -2.61692e-07,
-            "histogram": 3.87059e-08
+            "macd": -2.20159e-07,
+            "signal": -2.53386e-07,
+            "histogram": 3.32264e-08
           }
         }
       },
       "EUR": {
         "pair": "SHIBEUR",
-        "last": 3.247e-06,
-        "change_24h_pct": -3.05,
-        "high_24h": 3.409e-06,
-        "low_24h": 3.229e-06,
-        "change_7d_pct": -0.73,
+        "last": 3.178e-06,
+        "change_24h_pct": -1.88,
+        "high_24h": 3.317e-06,
+        "low_24h": 3.054e-06,
+        "change_7d_pct": -3.61,
         "open_candle": {
-          "date": "2026-12-03",
-          "open": 3.323e-06,
-          "high": 3.36e-06,
-          "low": 3.229e-06,
-          "last": 3.247e-06
+          "date": "2026-12-04",
+          "open": 3.237e-06,
+          "high": 3.283e-06,
+          "low": 3.161e-06,
+          "last": 3.178e-06
         },
         "daily": {
-          "last_closed_date": "2026-12-02",
-          "last_close": 3.319e-06,
+          "last_closed_date": "2026-12-03",
+          "last_close": 3.248e-06,
           "closed_candles": 720,
-          "rsi14": 38.15,
-          "atr14": 1.72488e-07,
-          "atr14_pct": 5.2,
-          "ema20": 3.452783e-06,
-          "ema50": 3.8170491e-06,
-          "ema200": 4.4877386e-06,
+          "rsi14": 35.56,
+          "atr14": 1.82024e-07,
+          "atr14_pct": 5.6,
+          "ema20": 3.4332798e-06,
+          "ema50": 3.7947335e-06,
+          "ema200": 4.4751898e-06,
           "bollinger_20_2": {
-            "middle": 3.39025e-06,
-            "upper": 3.6877717e-06,
-            "lower": 3.0927283e-06,
-            "width_pct": 17.55,
-            "percent_b": 0.38
+            "middle": 3.35965e-06,
+            "upper": 3.5710447e-06,
+            "lower": 3.1482553e-06,
+            "width_pct": 12.58,
+            "percent_b": 0.236
           },
           "macd_12_26_9": {
-            "macd": -1.81666e-07,
-            "signal": -2.17248e-07,
-            "histogram": 3.55827e-08
+            "macd": -1.76763e-07,
+            "signal": -2.09151e-07,
+            "histogram": 3.23883e-08
           }
         }
       }
