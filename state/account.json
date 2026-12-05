@@ -4,7 +4,10 @@
     "pass_usd": 1120,
     "fail_usd": 950,
     "long_only": true,
-    "stop_loss_orders": false
+    "stop_loss_orders": false,
+    "status": "failed",
+    "failed_reported_at": "2026-12-04T18:31:29Z",
+    "failed_note": "Nuno on Telegram: 'I have gone below 950. The challenge failed.' The floor alert fired at 18:00 UTC. No sale of trade-7 was reported, so the position is left as last recorded."
   },
   "balance_usd": 1015.95,
   "balance_basis": "cost basis; equity varies with the open position",
