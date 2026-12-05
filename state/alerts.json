@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T08:14:06Z",
+  "updated_at": "2026-12-05T08:14:55Z",
   "updated_by": "claude (daily brief)",
-  "eur_usd": 1.07983,
-  "note": "Trade-7 still open after both exits fired (stop 3 Dec 09:40 UTC, 24h 4 Dec 07:30 UTC); brief says sell all now, before the 13:30 jobs report. Added a sell alert at the $950 floor price. The 27 Nov flash set was dropped (7 days).",
+  "eur_usd": 1.07941,
+  "note": "Challenge failed: the $950 floor alert fired 4 Dec 18:00 UTC and Nuno reported the failure and asked to close the bot (4 Dec 18:29 UTC). Last armed alert disabled; flash dip switched off in config/flash.json. Trade-7 has no reported sale.",
   "alerts": [
     {
       "id": "btc-watch-low",
@@ -94,7 +94,7 @@
       "pair": "XBTEUR",
       "kind": "action",
       "trade": "sell_all",
-      "status": "armed",
+      "status": "disabled",
       "armed_at": "2026-12-03T07:26:00Z",
       "valid_from": null,
       "valid_until": null,
@@ -111,7 +111,9 @@
           "flash-20261203-0650-stop",
           "flash-20261203-0650-time"
         ]
-      }
+      },
+      "disabled_at": "2026-12-05T08:14:55Z",
+      "disabled_reason": "challenge failed; Nuno asked to close the bot (4 Dec)"
     },
     {
       "pair": "XBTEUR",
