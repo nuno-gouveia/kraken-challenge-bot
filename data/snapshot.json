@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-06T08:12:21Z",
+  "fetched_at": "2026-12-06T15:40:53Z",
   "source": "Kraken public API (OHLC 1440 and 60 minute)",
   "notes": "Daily indicators use closed UTC daily candles only; open_candle is today's, still moving. change_24h_pct is against the open of the hourly candle 24 hours back; change_7d_pct against the daily close seven days back.",
-  "eur_usd": 1.07838,
+  "eur_usd": 1.07808,
   "assets": {
     "BTC": {
       "USD": {
         "pair": "XBTUSD",
-        "last": 43884.2,
-        "change_24h_pct": -1.98,
-        "high_24h": 45142.8,
-        "low_24h": 40702.6,
-        "change_7d_pct": -26.03,
+        "last": 46660.9,
+        "change_24h_pct": 8.78,
+        "high_24h": 47288.8,
+        "low_24h": 41750.5,
+        "change_7d_pct": -21.34,
         "open_candle": {
           "date": "2026-12-06",
           "open": 43027.8,
-          "high": 44516.4,
+          "high": 47288.8,
           "low": 42500.1,
-          "last": 43889.8
+          "last": 46669.7
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -45,17 +45,17 @@
       },
       "EUR": {
         "pair": "XBTEUR",
-        "last": 40694.5,
-        "change_24h_pct": -1.92,
-        "high_24h": 41857.5,
-        "low_24h": 37777.5,
-        "change_7d_pct": -25.02,
+        "last": 43281.4,
+        "change_24h_pct": 8.84,
+        "high_24h": 43884.0,
+        "low_24h": 38900.0,
+        "change_7d_pct": -20.25,
         "open_candle": {
           "date": "2026-12-06",
           "open": 39886.0,
-          "high": 41262.7,
+          "high": 43884.0,
           "low": 39750.0,
-          "last": 40687.8
+          "last": 43281.4
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -85,17 +85,17 @@
     "ETH": {
       "USD": {
         "pair": "ETHUSD",
-        "last": 1396.83,
-        "change_24h_pct": -0.76,
-        "high_24h": 1421.85,
-        "low_24h": 1240.01,
-        "change_7d_pct": -15.14,
+        "last": 1438.04,
+        "change_24h_pct": 9.82,
+        "high_24h": 1452.46,
+        "low_24h": 1271.6,
+        "change_7d_pct": -12.64,
         "open_candle": {
           "date": "2026-12-06",
           "open": 1327.89,
-          "high": 1411.85,
+          "high": 1452.46,
           "low": 1325.35,
-          "last": 1397.24
+          "last": 1438.04
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -123,17 +123,17 @@
       },
       "EUR": {
         "pair": "ETHEUR",
-        "last": 1295.97,
-        "change_24h_pct": -0.66,
-        "high_24h": 1320.0,
-        "low_24h": 1151.12,
-        "change_7d_pct": -13.9,
+        "last": 1334.08,
+        "change_24h_pct": 10.1,
+        "high_24h": 1347.89,
+        "low_24h": 1179.58,
+        "change_7d_pct": -11.37,
         "open_candle": {
           "date": "2026-12-06",
           "open": 1231.19,
-          "high": 1309.0,
+          "high": 1347.89,
           "low": 1229.33,
-          "last": 1295.97
+          "last": 1334.08
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -163,17 +163,17 @@
     "LINK": {
       "USD": {
         "pair": "LINKUSD",
-        "last": 7.3502,
-        "change_24h_pct": -2.7,
-        "high_24h": 7.58951,
-        "low_24h": 6.86596,
-        "change_7d_pct": -18.64,
+        "last": 7.62172,
+        "change_24h_pct": 7.14,
+        "high_24h": 7.67356,
+        "low_24h": 6.85,
+        "change_7d_pct": -15.64,
         "open_candle": {
           "date": "2026-12-06",
           "open": 7.27114,
-          "high": 7.48587,
-          "low": 7.2532,
-          "last": 7.3502
+          "high": 7.67356,
+          "low": 6.85,
+          "last": 7.62172
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -201,17 +201,17 @@
       },
       "EUR": {
         "pair": "LINKEUR",
-        "last": 6.82444,
-        "change_24h_pct": -2.51,
-        "high_24h": 7.03372,
-        "low_24h": 6.3632,
-        "change_7d_pct": -17.47,
+        "last": 7.06638,
+        "change_24h_pct": 7.39,
+        "high_24h": 7.11778,
+        "low_24h": 6.40477,
+        "change_7d_pct": -14.55,
         "open_candle": {
           "date": "2026-12-06",
           "open": 6.721,
-          "high": 6.93553,
+          "high": 7.11778,
           "low": 6.71949,
-          "last": 6.82444
+          "last": 7.06638
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -241,17 +241,17 @@
     "BCH": {
       "USD": {
         "pair": "BCHUSD",
-        "last": 164.51,
-        "change_24h_pct": -2.32,
-        "high_24h": 168.0,
+        "last": 176.7,
+        "change_24h_pct": 15.73,
+        "high_24h": 177.61,
         "low_24h": 149.26,
-        "change_7d_pct": -22.11,
+        "change_7d_pct": -16.34,
         "open_candle": {
           "date": "2026-12-06",
           "open": 157.86,
-          "high": 166.5,
+          "high": 177.61,
           "low": 157.6,
-          "last": 164.51
+          "last": 176.7
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -279,17 +279,17 @@
       },
       "EUR": {
         "pair": "BCHEUR",
-        "last": 153.04,
-        "change_24h_pct": -1.96,
-        "high_24h": 155.74,
-        "low_24h": 138.41,
-        "change_7d_pct": -20.91,
+        "last": 163.91,
+        "change_24h_pct": 15.7,
+        "high_24h": 164.54,
+        "low_24h": 138.48,
+        "change_7d_pct": -15.29,
         "open_candle": {
           "date": "2026-12-06",
           "open": 146.2,
-          "high": 154.41,
+          "high": 164.54,
           "low": 146.19,
-          "last": 153.04
+          "last": 163.91
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -319,17 +319,17 @@
     "DOGE": {
       "USD": {
         "pair": "XDGUSD",
-        "last": 0.0460124,
-        "change_24h_pct": -0.32,
-        "high_24h": 0.0463584,
-        "low_24h": 0.0415416,
-        "change_7d_pct": -18.87,
+        "last": 0.0495319,
+        "change_24h_pct": 14.81,
+        "high_24h": 0.0498791,
+        "low_24h": 0.041667,
+        "change_7d_pct": -12.67,
         "open_candle": {
           "date": "2026-12-06",
           "open": 0.0444908,
-          "high": 0.0463584,
+          "high": 0.0498791,
           "low": 0.0444653,
-          "last": 0.0460124
+          "last": 0.0495319
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -357,17 +357,17 @@
       },
       "EUR": {
         "pair": "XDGEUR",
-        "last": 0.042671,
-        "change_24h_pct": -0.1,
-        "high_24h": 0.0429637,
-        "low_24h": 0.0385251,
-        "change_7d_pct": -17.72,
+        "last": 0.0459544,
+        "change_24h_pct": 14.89,
+        "high_24h": 0.0462176,
+        "low_24h": 0.0386767,
+        "change_7d_pct": -11.39,
         "open_candle": {
           "date": "2026-12-06",
           "open": 0.041297,
-          "high": 0.0429637,
+          "high": 0.0462176,
           "low": 0.041297,
-          "last": 0.042671
+          "last": 0.0459544
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -397,17 +397,17 @@
     "SHIB": {
       "USD": {
         "pair": "SHIBUSD",
-        "last": 3.06e-06,
-        "change_24h_pct": 2.31,
-        "high_24h": 3.068e-06,
-        "low_24h": 2.766e-06,
-        "change_7d_pct": -14.12,
+        "last": 3.232e-06,
+        "change_24h_pct": 12.85,
+        "high_24h": 3.262e-06,
+        "low_24h": 2.806e-06,
+        "change_7d_pct": -9.29,
         "open_candle": {
           "date": "2026-12-06",
           "open": 2.996e-06,
-          "high": 3.068e-06,
+          "high": 3.262e-06,
           "low": 2.988e-06,
-          "last": 3.06e-06
+          "last": 3.232e-06
         },
         "daily": {
           "last_closed_date": "2026-12-05",
@@ -435,17 +435,17 @@
       },
       "EUR": {
         "pair": "SHIBEUR",
-        "last": 2.838e-06,
-        "change_24h_pct": 2.38,
-        "high_24h": 2.843e-06,
-        "low_24h": 2.561e-06,
-        "change_7d_pct": -12.73,
+        "last": 3.006e-06,
+        "change_24h_pct": 13.86,
+        "high_24h": 3.023e-06,
+        "low_24h": 2.6e-06,
+        "change_7d_pct": -7.56,
         "open_candle": {
           "date": "2026-12-06",
           "open": 2.782e-06,
-          "high": 2.843e-06,
+          "high": 3.023e-06,
           "low": 2.77e-06,
-          "last": 2.838e-06
+          "last": 3.006e-06
         },
         "daily": {
           "last_closed_date": "2026-12-05",
